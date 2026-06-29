@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Left Hand Man | Vincenzo Giordano</title>
+    <style>
+        /* Global Styles & Dark Theme */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Impact', 'Arial Black', sans-serif;
+            text-transform: uppercase;
+        }
+        body {
+            background-color: #0d0d0d;
+            color: #fff;
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(180deg, #000 60%, rgba(0,0,0,0) 100%);
+            padding: 20px;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid #ff0000;
+        }
+        .logo {
+            font-size: 1.8rem;
+            letter-spacing: 2px;
+            color: #ff0000;
+            text-shadow: 2px 2px #000;
+        }
+        .logo span { color: #fff; }
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 1.1rem;
+            transition: color 0.3s;
+        }
+        nav a:hover { color: #ff0000; }
+
+        /* Section Layouts */
+        section {
+            padding: 100px 20px 60px 20px;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+        h2 {
+            font-size: 3rem;
+            margin-bottom: 30px;
+            color: #ff0000;
+            letter-spacing: 3px;
+        }
+
+        /* Hero / Homepage */
+        #home {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.9)), url('your-action-shot.jpg') no-repeat center center/cover;
+        }
+        .hero-title {
+            font-size: 4.5rem;
+            line-height: 1;
+            margin-bottom: 10px;
+        }
+        .hero-subtitle {
+            font-size: 1.5rem;
+            color: #aaa;
+            letter-spacing: 5px;
+            margin-bottom: 30px;
+        }
+        .btn {
+            background-color: #ff0000;
+            color: #fff;
+            padding: 12px 30px;
+            text-decoration: none;
+            font-size: 1.2rem;
+            border: none;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        .btn:hover { background-color: #b30000; }
+
+        /* Merch / Shop */
+        #shop { background-color: #141414; }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            width: 100%;
+            max-width: 1200px;
+        }
+        .card {
+            background-color: #1f1f1f;
+            border: 1px solid #333;
+            padding: 20px;
+            border-radius: 4px;
+            transition: transform 0.3s, border-color 0.3s;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: #ff0000;
+        }
+        .product-img {
+            width: 100%;
+            height: 250px;
+            background-color: #333; /* Placeholder */
+            margin-bottom: 15px;
+            object-fit: cover;
+        }
+        .price {
+            color: #ff0000;
+            font-size: 1.4rem;
+            margin: 10px 0;
+        }
+
+        /* Schedule / Dates */
+        #dates { background-color: #0d0d0d; }
+        .table-container {
+            width: 100%;
+            max-width: 900px;
+            overflow-x: auto;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+        }
+        th, td {
+            padding: 15px;
+            border-bottom: 1px solid #222;
+        }
+        th { color: #ff0000; font-size: 1.2rem; }
+        tr:hover { background-color: #141414; }
+
+        /* Media Queries */
+        @media (max-width: 768px) {
+            .hero-title { font-size: 3rem; }
+            header { flex-direction: column; gap: 10px; }
+            nav a { margin: 0 10px; font-size: 0.9rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation Header -->
+    <header>
+        <div class="logo">THE LEFT HAND MAN | <span>VINCENZO</span></div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#shop">Merchandise</a>
+            <a href="#dates">Live Dates</a>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home">
+        <h1 class="hero-title">VINCENZO GIORDANO</h1>
+        <p class="hero-subtitle">THE LEFT HAND MAN</p>
+        <p style="max-width: 600px; font-family: 'Arial', sans-serif; text-transform: none; color: #ccc; margin-bottom: 30px;">
+            The most dangerous asset on the independent circuit. Unforgiving, calculating, and always one step ahead. 
+        </p>
+        <a href="#dates" class="btn">See Live Dates</a>
+    </section>
+
+    <!-- Shop Section -->
+    <section id="shop">
+        <h2>Exclusive Merchandise</h2>
+        <div class="grid">
+            <!-- Product 1 -->
+            <div class="card">
+                <img src="tshirt-placeholder.jpg" alt="Left Hand Man T-Shirt" class="product-img">
+                <h3>Official T-Shirt</h3>
+                <p class="price">$30.00</p>
+                <button class="btn" onclick="alert('Link to your payment processor here!')">Buy Now</button>
+            </div>
+            <!-- Product 2 -->
+            <div class="card">
+                <img src="8x10-placeholder.jpg" alt="Signed 8x10" class="product-img">
+                <h3>Signed 8x10 Print</h3>
+                <p class="price">$15.00</p>
+                <button class="btn" onclick="alert('Link to your payment processor here!')">Buy Now</button>
+            </div>
+            <!-- Product 3 -->
+            <div class="card">
+                <img src="cards-placeholder.jpg" alt="Trading Card" class="product-img">
+                <h3>Exclusive Trading Cards</h3>
+                <p class="price">$10.00</p>
+                <button class="btn" onclick="alert('Link to your payment processor here!')">Buy Now</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Schedule Section -->
+    <section id="dates">
+        <h2>Upcoming Live Dates</h2>
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Date</th>
+                        <th>Promotion</th>
+                        <th>Location</th>
+                        <th>Tickets</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>July 18, 2026</td>
+                        <td>Independent Show</td>
+                        <td>New York, NY</td>
+                        <td><a href="#" class="btn" style="padding: 5px 15px; font-size: 0.9rem;">Tickets</a></td>
+                    </tr>
+                    <tr>
+                        <td>August 05, 2026</td>
+                        <td>Championship Wrestling</td>
+                        <td>Bronx, NY</td>
+                        <td><a href="#" class="btn" style="padding: 5px 15px; font-size: 0.9rem;">Tickets</a></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+</body>
+</html> 
